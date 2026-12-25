@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Меню кафе</string>
+    <string name="category_breakfast">Завтраки</string>
+    <string name="category_lunch">Обеды</string>
+    <string name="category_drinks">Напитки</string>
+    <string name="dish_1">Омлет с овощами</string>
+    <string name="dish_2">Сырники</string>
+    <string name="dish_3">Борщ</string>
+    <string name="dish_4">Котлета с пюре</string>
+    <string name="dish_5">Чай</string>
+    <string name="dish_6">Кофе</string>
+    <string name="price_1">250 ₽</string>
+    <string name="price_2">180 ₽</string>
+    <string name="price_3">220 ₽</string>
+    <string name="price_4">300 ₽</string>
+    <string name="price_5">90 ₽</string>
+    <string name="price_6">150 ₽</string>
+    <string name="btn_share">Поделиться</string>
+    <string name="btn_export">Экспорт</string>
+    <string name="share_text">Меню кафе: %1$s</string>
+    <string name="about_title">О кафе</string>
+    <string name="theme_name">Theme.Cafe</string>
+    <string name="dialog_export_title">Экспорт меню</string>
+    <string name="dialog_export_message">Сохранить меню в файл?</string>
+</resources>

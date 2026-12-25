@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <FrameLayout
+        android:id="@+id/frameLayout"
+        android:layout_width="0dp"
+        android:layout_height="120dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/imageCover"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:srcCompat="@color/cafe_primary" />
+
+        <ImageView
+            android:id="@+id/imageLogo"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_gravity="center"
+            app:srcCompat="@mipmap/ic_launcher" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/categoriesContainer"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/frameLayout">
+
+        <TextView
+            android:id="@+id/tabBreakfast"
+            style="@style/CategoryTab"
+            android:layout_weight="1"
+            android:text="@string/category_breakfast" />
+
+        <TextView
+            android:id="@+id/tabLunch"
+            style="@style/CategoryTab"
+            android:layout_weight="1"
+            android:text="@string/category_lunch" />
+
+        <TextView
+            android:id="@+id/tabDrinks"
+            style="@style/CategoryTab"
+            android:layout_weight="1"
+            android:text="@string/category_drinks" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/dishesContainer"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="vertical"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/categoriesContainer">
+
+        <TextView
+            android:id="@+id/dish1"
+            style="@style/DishName"
+            android:text="@string/dish_1" />
+        <TextView
+            android:id="@+id/price1"
+            style="@style/DishPrice"
+            android:text="@string/price_1" />
+        <TextView
+            android:id="@+id/dish2"
+            style="@style/DishName"
+            android:text="@string/dish_2" />
+        <TextView
+            android:id="@+id/price2"
+            style="@style/DishPrice"
+            android:text="@string/price_2" />
+        <TextView
+            android:id="@+id/dish3"
+            style="@style/DishName"
+            android:text="@string/dish_3" />
+        <TextView
+            android:id="@+id/price3"
+            style="@style/DishPrice.Sale"
+            android:text="@string/price_3" />
+    </LinearLayout>
+
+    <GridLayout
+        android:id="@+id/gridLayout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:columnCount="3"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/dishesContainer">
+
+        <ImageView style="@style/DishPhoto" app:srcCompat="@android:drawable/ic_menu_gallery" />
+        <ImageView style="@style/DishPhoto" app:srcCompat="@android:drawable/ic_menu_gallery" />
+        <ImageView style="@style/DishPhoto" app:srcCompat="@android:drawable/ic_menu_gallery" />
+        <ImageView style="@style/DishPhoto" app:srcCompat="@android:drawable/ic_menu_gallery" />
+        <ImageView style="@style/DishPhoto" app:srcCompat="@android:drawable/ic_menu_gallery" />
+        <ImageView style="@style/DishPhoto" app:srcCompat="@android:drawable/ic_menu_gallery" />
+    </GridLayout>
+
+    <LinearLayout
+        android:id="@+id/buttonsContainer"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/gridLayout">
+
+        <Button
+            android:id="@+id/btnShare"
+            style="@style/CafeButton"
+            android:layout_weight="1"
+            android:text="@string/btn_share" />
+
+        <Button
+            android:id="@+id/btnExport"
+            style="@style/CafeButton"
+            android:layout_weight="1"
+            android:text="@string/btn_export" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

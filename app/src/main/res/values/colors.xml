@@ -1,0 +1,8 @@
+<resources>
+    <color name="cafe_primary">#6D4C41</color>
+    <color name="cafe_on_primary">#FFFFFF</color>
+    <color name="cafe_surface">#FFF8E1</color>
+    <color name="cafe_on_surface">#3E2723</color>
+    <color name="cafe_accent">#FF7043</color>
+    <color name="cafe_sale">#D32F2F</color>
+</resources>

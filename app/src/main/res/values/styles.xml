@@ -1,0 +1,40 @@
+<resources>
+    <style name="CategoryTab">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/cafe_on_surface</item>
+        <item name="android:padding">8dp</item>
+    </style>
+
+    <style name="DishName">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/cafe_on_surface</item>
+    </style>
+
+    <style name="DishPrice">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/cafe_accent</item>
+    </style>
+
+    <style name="DishPrice.Sale">
+        <item name="android:textColor">@color/cafe_sale</item>
+    </style>
+
+    <style name="DishPhoto">
+        <item name="android:layout_width">60dp</item>
+        <item name="android:layout_height">60dp</item>
+        <item name="android:layout_margin">8dp</item>
+    </style>
+
+    <style name="CafeButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+</resources>
